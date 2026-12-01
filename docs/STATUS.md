@@ -13,7 +13,7 @@
 - 第一次湊滿四種結局時，額外顯示「恭喜你湊滿了全部結局。如果有意見，請洽開發者。」（只出現一次）
 - 破關紀錄存在手機的 localStorage `fe-saga`（rounds、next、seen）。
 - 新增：尋寶範圍可以自己選 100／300／800 公尺（在「重新撒寶物」對話框選，選過會記住，存在 `fe-hunt-size`），預設 300 公尺。小範圍時寶物離自己、兩顆之間都至少隔 30 公尺；雷達最小範圍從 1 公里降到 300 公尺。
-- 2026-12-01 換新圖示（總機選的 Gemini 版）：PWA 圖示（manifest 192／512／maskable、apple-touch-icon）換成 ~/Projects/app-icons/batch4/out 的新圖；瀏覽器分頁圖示由 favicon.svg 改成 favicon.png。舊的 scripts/make-icons.mjs 與 npm run icons 已拿掉，避免再產生舊圖示蓋掉新圖。
+- 2026-12-01 換新圖示（使用者改選的 Gemini 版，無星星；同日再換一次）：PWA 圖示（manifest 192／512／maskable、apple-touch-icon）換成 ~/Projects/app-icons/batch4/out 的新圖；瀏覽器分頁圖示由 favicon.svg 改成 favicon.png。舊的 scripts/make-icons.mjs 與 npm run icons 已拿掉，避免再產生舊圖示蓋掉新圖。
 
 ## 已定案的決定
 - 七龍珠的梗只用文字和一般 emoji：不畫神龍、不放原作音效和龍珠圖案，冒出來的東西永遠不現身。
